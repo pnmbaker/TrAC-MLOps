@@ -41,7 +41,7 @@ Weights & Biases is used to track:
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/pnmbaker/TrAC-MLOps.git
 cd TrAC-MLOps
 ```
 
