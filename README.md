@@ -87,6 +87,17 @@ model.pt
 
 The model weights can be loaded into the same model architecture using PyTorch.
 
+## Model Deployment
+
+The trained MNIST model is deployed using FastAPI. The API accepts an uploaded image, converts it to grayscale, preprocesses it to match the MNIST format, and returns the predicted digit and confidence score.
+
+### Run the API Locally
+
+Install the dependencies:
+
+```bash
+pip install -r requirements.txt
+
 ## Project Files
 
 - `train.py` - Contains the model architecture, training loop, validation, and W&B logging.
