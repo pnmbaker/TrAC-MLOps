@@ -12,5 +12,5 @@ COPY model.pt .
 
 EXPOSE 8000
 
-# Set up the command to run the FastAPI application
+# Set up the command to run your FastAPI application
 CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8000"]
